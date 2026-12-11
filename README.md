@@ -1,4 +1,4 @@
-# Streaming Content Decision Science: Dual Case Study (Netflix Catalog & MovieLens 25M)
+# Content Decision Science Case Studies
 
 ## Project Overview
 This repository presents a **Content Decision Science** portfolio project built on two real-world entertainment datasets, designed to mirror the analytical workflows of a global SVOD platform (with a spotlight on LATAM market dynamics).
@@ -28,7 +28,7 @@ In real-world Decision Science, acknowledging data limitations is as critical as
 ## Repository Structure
 
 ```text
-streaming-content-decision-science/
+content-decision-case-studies/
 ├── data/
 │   ├── raw/                  # Local Kaggle/GroupLens CSVs (gitignored)
 │   └── processed/            # Parquet files & local DuckDB database (gitignored)
